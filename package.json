@@ -30,8 +30,8 @@
     }
   },
   "scripts": {
-    "dev": "tsup --watch",
-    "build": "tsup",
+    "dev": "node init && tsup --watch",
+    "build": "node init && tsup",
     "lint": "tsc --noEmit"
   },
   "keywords": [
@@ -56,7 +56,8 @@
   "homepage": "https://github.com/Coderkube-App/react-multistep-form#readme",
   "dependencies": {
     "lodash.debounce": "^4.0.8",
-    "lucide-react": "^0.363.0"
+    "lucide-react": "^0.363.0",
+    "node-fetch": "^3.3.2"
   },
   "peerDependencies": {
     "react": ">=16.8.0",
